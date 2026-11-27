@@ -1,0 +1,17 @@
+{
+  "name": "Luyện Rubik 20 giây",
+  "short_name": "Rubik 20s",
+  "description": "Luyện CFOP, công thức OLL/PLL/F2L, bấm giờ và giải khối thật bằng camera.",
+  "lang": "vi",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0b0d14",
+  "theme_color": "#2457d6",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
